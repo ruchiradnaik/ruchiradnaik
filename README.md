@@ -1,25 +1,13 @@
-# Hi, I'm Ruchir 👋
+<img src="assets/seq-header.svg" width="100%" alt="Ruchir Adnaik, AI engineer. Sequence diagram of how I work: you bring a problem, I explore the data, build, ship to production, and you get a working system.">
 
-AI Engineer in Pune at **Equations Work**. 1 year of building software, designing, shipping and running AI/ML and Generative AI systems.
+<a href="https://github.com/ruchiradnaik/henchly"><img src="assets/seq-henchly.svg" width="100%" alt="henchly: AI teammates you own. Your models, your keys. They ask before they act."></a>
+<a href="https://github.com/ruchiradnaik/kiln"><img src="assets/seq-kiln.svg" width="100%" alt="kiln: a software factory in your team's chat. Agents build in a sandbox; a person merges."></a>
+<a href="https://github.com/ruchiradnaik/CodeSentinal"><img src="assets/seq-codesentinal.svg" width="100%" alt="CodeSentinal: automated code fixing and review."></a>
 
-These days I build AI agents that do real work, and I make sure a person approves anything that matters.
+Live sites: [henchly](https://ruchiradnaik.github.io/henchly/) · [kiln](https://ruchiradnaik.github.io/kiln/)
 
-## What I'm building
+### Earlier work
 
-| Project | What it is |
-|---|---|
-| [**henchly**](https://github.com/ruchiradnaik/henchly) · [site](https://ruchiradnaik.github.io/henchly/) | Open-source AI teammates you own: bots on your models and keys, taught by skills, that ask before they act. |
-| [**kiln**](https://github.com/ruchiradnaik/kiln) · [site](https://ruchiradnaik.github.io/kiln/) | A software factory in your team's chat. Agents plan, build, test and review in a sandbox, and a person merges every PR. |
-| [**CodeSentinal**](https://github.com/ruchiradnaik/CodeSentinal) | Automated code fixing and review. |
-| [**portfolio**](https://github.com/ruchiradnaik/portfolio) · [site](https://ruchiradnaik.github.io/portfolio/) | My portfolio: five bots that tell you who I am. |
-
-## Earlier work
-
-- [Eco_Routes](https://github.com/ruchiradnaik/Eco_Routes): greener route planning
-- [AI-Career-Coach](https://github.com/ruchiradnaik/AI-Career-Coach)
-- [Textual-Entailment-Recognition-System](https://github.com/ruchiradnaik/Textual-Entailment-Recognition-System): NLP for entailment, contradiction and neutral
-- [Mood_Analyzer](https://github.com/ruchiradnaik/Mood_Analyzer): mood and activity analysis with music recommendations
-
-## Stack
+[Eco_Routes](https://github.com/ruchiradnaik/Eco_Routes) · [AI-Career-Coach](https://github.com/ruchiradnaik/AI-Career-Coach) · [Textual-Entailment-Recognition-System](https://github.com/ruchiradnaik/Textual-Entailment-Recognition-System) · [Mood_Analyzer](https://github.com/ruchiradnaik/Mood_Analyzer)
 
 Python · TypeScript · LLMs and agents · RAG · ML pipelines · AWS · CI/CD
