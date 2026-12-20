@@ -4,7 +4,7 @@
 <a href="https://github.com/ruchiradnaik/kiln"><img src="assets/seq-kiln.svg" width="100%" alt="kiln: a software factory in your team's chat. Agents build in a sandbox; a person merges."></a>
 <a href="https://github.com/ruchiradnaik/CodeSentinal"><img src="assets/seq-codesentinal.svg" width="100%" alt="CodeSentinal: automated code fixing and review."></a>
 
-Live sites: [henchly](https://ruchiradnaik.github.io/henchly/) · [kiln](https://ruchiradnaik.github.io/kiln/)
+Live sites: [henchly](https://ruchiradnaik.github.io/henchly/) · [kiln](https://kiln.ruchiradnaik.dev/)
 
 ### Earlier work
 
