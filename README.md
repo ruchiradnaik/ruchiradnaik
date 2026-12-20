@@ -1,6 +1,6 @@
 # Hi, I'm Ruchir 👋
 
-AI Engineer in Pune at **Equations Work**. 12+ years building software, 5+ of them designing, shipping and running AI/ML and Generative AI systems.
+AI Engineer in Pune at **Equations Work**. 1 year of building software, designing, shipping and running AI/ML and Generative AI systems.
 
 These days I build AI agents that do real work, and I make sure a person approves anything that matters.
 
